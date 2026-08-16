@@ -1,6 +1,6 @@
 ### Add new EssenceExtractor Recipe:
 
-Add Recipe in ´/datagen/EssentiaRecipeProvider.java´:
+Add Recipe in `/datagen/EssentiaRecipeProvider.java`:
 
 ``` java
 private void essenceExtractorRecipes() {
