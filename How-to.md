@@ -1,11 +1,11 @@
-### add new EssenceExtracto Recipe:
+### Add new EssenceExtracto Recipe:
 
 
 
-### add new Block/Item Tags:
+### Add new Block/Item Tags:
 
 
 
 
-###  add a Item/Block to Tag:
+### Add a Item/Block to Tag:
 
