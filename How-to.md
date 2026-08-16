@@ -18,6 +18,9 @@ private void essenceExtractorRecipes() {
 
 Run `Data` to generate recipe json files before launching ...
 
+<img width="278" height="223" alt="image" src="https://github.com/user-attachments/assets/f26db656-3ef1-4a5a-988e-d751650ee0d6" />
+
+
 ---
 
 ### Add new Block/Item Tags:
