@@ -16,7 +16,9 @@ private void essenceExtractorRecipes() {
 
 ```
 
+Run `Data` to generate recipe json files before launching ...
 
+---
 
 ### Add new Block/Item Tags:
 
