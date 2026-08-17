@@ -1,6 +1,6 @@
 ### Add new EssenceExtractor Recipe:
 
-Add Recipe in `/datagen/EssentiaRecipeProvider.java`:
+Add Recipe in `/essentia/datagen/EssentiaRecipeProvider.java`:
 
 ``` java
 private void essenceExtractorRecipes() {
@@ -25,8 +25,28 @@ Run `Data` to generate recipe json files before launching ...
 
 ### Add new Block/Item Tags:
 
+Add new tag in `/essentia/tags/EssentiaTags.java`
 
+> For Blocks: 
+``` java
+public staic class Blocks {
+  public static final TagKey<Block> #TAG_NAME# = createTag("#TAG_NAME#);
 
+  private static TagKey<Block> createTag(String name) {}
+}
+```
+
+> For Items:
+``` java
+public staic class Items {
+  public static final TagKey<Item> #TAG_NAME# = createTag("#TAG_NAME#);
+
+  private static TagKey<Item> createTag(String name) {}
+}
+```
+
+---
 
 ### Add a Item/Block to Tag:
+Add Block to tag-category in `/essentia/datagen/EssentiaBlockTagProvider.java`:
 
