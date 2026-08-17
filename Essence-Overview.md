@@ -109,8 +109,8 @@
 ---
 
 _Essence Type:_
-- _Input Item [Amount: ____ ] [Tier 1: Catalysator + Input Amount]_
+- _Input Item [Tier 1: Catalysator + Input Amount]_
 
 e.g.
 Earth Essence:
-- Clay Ball [Amount: 4] [Tier 1: Magic Dust + 4 Clay Ball]
+- Clay Ball [Tier 1: Magic Dust + 4 Clay Ball]
