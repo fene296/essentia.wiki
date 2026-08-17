@@ -6,7 +6,7 @@ Add Recipe in `/essentia/datagen/EssentiaRecipeProvider.java`:
 private void essenceExtractorRecipes() {
      EssenceExtractorRecipeBuilder.extractRecipe(RecipeCategory.MISC,
              #Input Ressource#, #Amount#, #Output Crystal#, #Amount#)
-             .duration(#Ticks #) //Optional -> (20ticks per second)
+             .duration(#Ticks#) //Optional -> (20ticks per second)
              .dust(#Dust Item#, #Amount#) //Optional -> (must have tag EssentiaTags.Items.MAGIC_DUST)
              .crystal(#Crystal Item#, #Amount#) //Optional -> (must have tag EssentiaTags.Items.CRYSTAL)
              .unlockedBy(getHasName(#Input Ressource#), has(#Input Ressource#))
@@ -30,7 +30,7 @@ Add new tag in `/essentia/tags/EssentiaTags.java`:
 > Blocks: 
 ``` java
 public staic class Blocks {
-  public static final TagKey<Block> #TAG_NAME# = createTag("#TAG_NAME#);
+  public static final TagKey<Block> #TAG_NAME# = createTag("#TAG_NAME#");
 
   private static TagKey<Block> createTag(String name) {}
 }
@@ -39,7 +39,7 @@ public staic class Blocks {
 > Items:
 ``` java
 public staic class Items {
-  public static final TagKey<Item> #TAG_NAME# = createTag("#TAG_NAME#);
+  public static final TagKey<Item> #TAG_NAME# = createTag("#TAG_NAME#");
 
   private static TagKey<Item> createTag(String name) {}
 }
@@ -54,8 +54,8 @@ Add Block-Tag in `/essentia/datagen/EssentiaBlockTagProvider.java`:
 ``` java
 @Override
 protected void addTags(HolderLookup.Provider provider) {
-   tag(_#TAG#_) //EssentiaTags.Blocks._#TAG#_ || BlockTags._#TAG#_
-      .add(_#BLOCK#_); //EssentiaBlocks.getResourceKey(EssentiaBlocks._#BLOCK#_.get()) || BlockIds._#BLOCK#_
+   tag(#TAG#) //EssentiaTags.Blocks.#TAG# || BlockTags.#TAG#
+      .add(#BLOCK#); //EssentiaBlocks.getResourceKey(EssentiaBlocks.#BLOCK#.get()) || BlockIds.#BLOCK#
 ```
 
 Add Item-Tag in `/essentia/datagen/EssentiaItemTagProvider.java`:
