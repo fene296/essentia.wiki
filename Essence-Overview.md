@@ -1,3 +1,7 @@
+List of all items from which the specified essence can be extracted. (Additional items may be required; see list.)
+
+Generally, place a resource, essence dust, and a primordial crystal into the essence extractor to obtain an essence crystal.
+
 ## Arcane Essence:
 - Amethyst Shard
 - Amethyst Cluster
