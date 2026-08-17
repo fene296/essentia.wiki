@@ -109,7 +109,7 @@
 ---
 
 _Essence Type:_
-_- Input Item [Amount: ____ ] [Tier 1: Catalysator + Input Amount]_
+- _Input Item [Amount: ____ ] [Tier 1: Catalysator + Input Amount]_
 
 e.g.
 Earth Essence:
