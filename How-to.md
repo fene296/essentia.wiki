@@ -49,7 +49,7 @@ public staic class Items {
 
 ### Add a Item/Block to Tag:
 
-Add Block-Tag in `/essentia/datagen/EssentiaBlockTagProvider.java`:
+> Add Block-Tag in `/essentia/datagen/EssentiaBlockTagProvider.java`:
 
 ``` java
 @Override
@@ -58,7 +58,7 @@ protected void addTags(HolderLookup.Provider provider) {
       .add(#BLOCK#); //EssentiaBlocks.getResourceKey(EssentiaBlocks.#BLOCK#.get()) || BlockIds.#BLOCK#
 ```
 
-Add Item-Tag in `/essentia/datagen/EssentiaItemTagProvider.java`:
+> Add Item-Tag in `/essentia/datagen/EssentiaItemTagProvider.java`:
 
 ``` java
 @Override
