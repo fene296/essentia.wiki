@@ -1,2 +1,17 @@
-Input amount -> Duration -> Output
-- 4x Dirt -> 50 ticks -> 1x Earth
+# Tier 1:
+
+## Arcane Essence:
+
+## Soul Essence:
+
+## Earth Essence:
+
+## Chaos Essence:
+
+## Aether Essence:
+
+## Light Essence:
+
+## Shadow Essence:
+
+## Time Essence:
