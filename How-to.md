@@ -25,9 +25,9 @@ Run `Data` to generate recipe json files before launching ...
 
 ### Add new Block/Item Tags:
 
-Add new tag in `/essentia/tags/EssentiaTags.java`
+Add new tag in `/essentia/tags/EssentiaTags.java`:
 
-> For Blocks: 
+> Blocks: 
 ``` java
 public staic class Blocks {
   public static final TagKey<Block> #TAG_NAME# = createTag("#TAG_NAME#);
@@ -36,7 +36,7 @@ public staic class Blocks {
 }
 ```
 
-> For Items:
+> Items:
 ``` java
 public staic class Items {
   public static final TagKey<Item> #TAG_NAME# = createTag("#TAG_NAME#);
@@ -48,5 +48,25 @@ public staic class Items {
 ---
 
 ### Add a Item/Block to Tag:
-Add Block to tag-category in `/essentia/datagen/EssentiaBlockTagProvider.java`:
+
+Add Block-Tag in `/essentia/datagen/EssentiaBlockTagProvider.java`:
+
+``` java
+@Override
+protected void addTags(HolderLookup.Provider provider) {
+   tag(_#TAG#_) //EssentiaTags.Blocks._#TAG#_ || BlockTags._#TAG#_
+      .add(_#BLOCK#_); //EssentiaBlocks.getResourceKey(EssentiaBlocks._#BLOCK#_.get()) || BlockIds._#BLOCK#_
+```
+
+Add Item-Tag in `/essentia/datagen/EssentiaItemTagProvider.java`:
+
+``` java
+@Override
+protected void addTags(HolderLookup.Provider provider) {
+   tag(#TAG#) //EssentiaTags.Items.#TAG# || ItemTags.#TAG#
+      .add(#ITEM#); //EssentiaItems.getResourceKey(EssentiaItems.#ITEM#.get()) || ItemIds.#ITEM#
+```
+
+Run `Data` to generate recipe json files before launching ...
+
 
