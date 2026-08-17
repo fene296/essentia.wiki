@@ -1,5 +1,3 @@
-# Tier 1:
-
 ## Arcane Essence:
 - Amethyst Shard
 - Amethyst Cluster
